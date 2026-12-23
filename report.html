@@ -241,6 +241,7 @@
   .main-grid .sub{margin:0;padding:0 0 0 12px;}
   .main-grid .sub .sd{font-size:12px;line-height:1.55;}
   @media(max-width:1100px){.main-grid{grid-template-columns:1fr;}}
+  .stk-row .top .num{white-space:nowrap;flex:none;}
 </style>
 </head>
 <body>
@@ -288,16 +289,42 @@
   </div>
   <div class="ov">
     <div class="col">
-      <h3><span class="idx">1</span>需求总盘</h3>
-      <div class="chips">
-        <span class="chip chip-g">已完成 <b>26</b></span>
-        <span class="chip chip-b">进行中 <b>8</b></span>
-        <span class="chip chip-o">未开始 <b>7</b></span>
-        <span class="chip chip-r">长期 <b>1</b></span>
+      <h3><span class="idx">1</span>按系统分类统计</h3>
+      <div class="stk-row">
+        <div class="top"><span class="nm">销售/auth/订单迁移</span><span class="num">共 <b>19</b> · 已完成 <b>13</b> · 进行中 <b>3</b> · 未开始 <b>3</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:68.4%"></div><div class="sg-dev" style="width:15.8%"></div><div class="sg-plan" style="width:15.8%"></div></div>
       </div>
-      <div class="row"><span class="k">覆盖系统/模块</span><span class="v"><b>6 大类</b>：人事管理、销售/auth/订单（迁移）、获客、数据中台、数据系统、运维</span></div>
-      <div class="row em"><span class="k">整体判断</span><span class="v">销售系统迁移<b>生产上线</b>（延后 1 个工作日）；人事系统接口同步上线、入转调离<b>转入开发</b>；数据中台完成<b>初版 UI 原型</b>；获客优化与数据核算<b>按期交付</b></span></div>
-      <div class="row warn"><span class="k">待关注</span><span class="v">绩效结算与一段财务绩效核算存在上下游依赖；2 处周报与需求表状态口径需统一；7 项未开始需求需下周启动</span></div>
+      <div class="stk-row">
+        <div class="top"><span class="nm">人事管理</span><span class="num">共 <b>9</b> · 已完成 <b>4</b> · 进行中 <b>2</b> · 未开始 <b>3</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:44.4%"></div><div class="sg-dev" style="width:22.2%"></div><div class="sg-plan" style="width:33.3%"></div></div>
+      </div>
+      <div class="stk-row">
+        <div class="top"><span class="nm">数据</span><span class="num">共 <b>7</b> · 已完成 <b>6</b> · 进行中 <b>1</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:85.7%"></div><div class="sg-dev" style="width:14.3%"></div></div>
+      </div>
+      <div class="stk-row">
+        <div class="top"><span class="nm">获客</span><span class="num">共 <b>3</b> · 已完成 <b>2</b> · 进行中 <b>1</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:66.7%"></div><div class="sg-dev" style="width:33.3%"></div></div>
+      </div>
+      <div class="stk-row">
+        <div class="top"><span class="nm">数据中台</span><span class="num">共 <b>2</b> · 已完成 <b>1</b> · 进行中 <b>1</b></span></div>
+        <div class="stk-bar"><div class="sg-done" style="width:50.0%"></div><div class="sg-dev" style="width:50.0%"></div></div>
+      </div>
+      <div class="stk-row">
+        <div class="top"><span class="nm">运维</span><span class="num">共 <b>1</b> · 长期 <b>1</b></span></div>
+        <div class="stk-bar"><div style="width:100.0%;background:#94a3b8"></div></div>
+      </div>
+      <div class="stk-row">
+        <div class="top"><span class="nm">直播</span><span class="num">共 <b>1</b> · 未开始 <b>1</b></span></div>
+        <div class="stk-bar"><div class="sg-plan" style="width:100.0%"></div></div>
+      </div>
+      <div class="legend" style="margin-top:12px;">
+        <span><span class="dot" style="background:#16a34a"></span>已完成</span>
+        <span><span class="dot" style="background:#2563eb"></span>进行中</span>
+        <span><span class="dot" style="background:#f59e0b"></span>未开始</span>
+        <span><span class="dot" style="background:#94a3b8"></span>长期</span>
+      </div>
+      <div class="chart-note">口径：按「12.21–12.25周」需求表「系统」列分类，复合系统（销售/auth/订单迁移相关）合并统计，全表 42 项，每行计一次。</div>
     </div>
     <div class="col">
       <h3><span class="idx">2</span>本周重点主线</h3>
